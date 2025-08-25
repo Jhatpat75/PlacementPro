@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { Building } from 'lucide-react';
+import { Briefcase } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
@@ -54,8 +54,8 @@ export default function LoginPage() {
       <Card className="w-full max-w-md bg-card text-card-foreground">
         <CardHeader className="text-center">
           <div className="mx-auto mb-4 flex items-center justify-center gap-2">
-             <Building className="h-8 w-8 text-primary" />
-             <h1 className="text-3xl font-bold">PlacementPro</h1>
+             <Briefcase className="h-8 w-8 text-primary" />
+             <h1 className="text-3xl font-bold">TalentFlow</h1>
           </div>
           <CardTitle className="text-2xl">Welcome Back</CardTitle>
           <CardDescription>Select your role to login to your account</CardDescription>

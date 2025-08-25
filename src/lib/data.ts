@@ -3,8 +3,8 @@ import type { Job, Candidate, CompanyHR } from './types';
 export const jobs: Job[] = [
   {
     id: 'job-1',
-    title: 'Senior Frontend Developer',
-    company: 'Innovatech',
+    title: 'Graduate Trainee - Technology (GTP)',
+    company: 'UBS',
     sector: 'Technology',
     location: 'San Francisco, CA',
     salary: '$120,000 - $150,000',
@@ -14,8 +14,8 @@ export const jobs: Job[] = [
   },
   {
     id: 'job-2',
-    title: 'Product Manager',
-    company: 'Solutions Co',
+    title: 'Software Development Engineer (Intern + FTE)',
+    company: 'Trilogy Innovations',
     sector: 'Business',
     location: 'New York, NY',
     salary: '$110,000 - $140,000',
@@ -25,8 +25,8 @@ export const jobs: Job[] = [
   },
   {
     id: 'job-3',
-    title: 'Data Scientist',
-    company: 'Data Insights',
+    title: 'Business Technology Solutions Associate (BTSA)',
+    company: 'ZS Associates',
     sector: 'Data Science',
     location: 'Remote',
     salary: '$130,000 - $160,000',
@@ -36,8 +36,8 @@ export const jobs: Job[] = [
   },
   {
     id: 'job-4',
-    title: 'UX/UI Designer',
-    company: 'Creative Minds',
+    title: 'Engineer Trainee - Technology',
+    company: 'American Express',
     sector: 'Design',
     location: 'Austin, TX',
     salary: '$90,000 - $115,000',
