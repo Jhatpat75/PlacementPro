@@ -3,30 +3,30 @@
 @tailwind utilities;
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Inter', sans-serif;
 }
 
 @layer base {
   :root {
-    --background: 36 80% 96%;
-    --foreground: 210 10% 23%;
-    --card: 0 0% 100%;
-    --card-foreground: 210 10% 23%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 210 10% 23%;
-    --primary: 206 72% 20%;
-    --primary-foreground: 0 0% 98%;
-    --secondary: 36 80% 92%;
-    --secondary-foreground: 210 10% 23%;
-    --muted: 36 80% 92%;
-    --muted-foreground: 210 10% 45%;
-    --accent: 23 66% 52%;
-    --accent-foreground: 0 0% 98%;
+    --background: 216 34% 12%;
+    --foreground: 210 40% 98%;
+    --card: 216 34% 17%;
+    --card-foreground: 210 40% 98%;
+    --popover: 216 34% 17%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 22 89% 55%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 216 34% 22%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 216 34% 22%;
+    --muted-foreground: 210 40% 60%;
+    --accent: 216 34% 22%;
+    --accent-foreground: 210 40% 98%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 36 80% 88%;
-    --input: 36 80% 88%;
-    --ring: 206 72% 20%;
+    --border: 216 34% 25%;
+    --input: 216 34% 25%;
+    --ring: 22 89% 65%;
     --chart-1: 206 72% 30%;
     --chart-2: 23 66% 62%;
     --chart-3: 197 37% 24%;
